@@ -1,5 +1,3 @@
-# DiGi.Scripting Wiki
-
 Script execution engines supporting C# Scripting and Python execution hosts inside desktop CAD applications.
 
 * **Target Framework:** `netstandard2.0`
