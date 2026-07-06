@@ -2,6 +2,8 @@
 
 Script execution engines supporting C# Scripting and Python execution hosts inside desktop CAD applications.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
